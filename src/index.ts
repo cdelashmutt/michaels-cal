@@ -233,7 +233,11 @@ try {
   if (!cal.value || cal.error) {
     throw new Error(`error generating ics: ${cal.error?.message ?? "unknown"}`);
   }
-  writeFileSync("./out/michaels-cal.ics", cal.value);
+  const calendarWithRefreshInterval = cal.value.replace(
+    "BEGIN:VCALENDAR\r\n",
+    "BEGIN:VCALENDAR\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\n",
+  );
+  writeFileSync("./out/michaels-cal.ics", calendarWithRefreshInterval);
   console.log(`wrote calendar with ${icsEvents.length} events`);
 } catch (e) {
   console.error("got error:", e);
