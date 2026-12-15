@@ -13,7 +13,7 @@ importers:
         version: 14.2.1
       ics:
         specifier: ^3.7.2
-        version: 3.7.2
+        version: 3.13.2
       node-html-parser:
         specifier: ^6.1.13
         version: 6.1.13
@@ -327,8 +327,8 @@ packages:
     resolution: {integrity: sha512-V5nVw1PAOgfI3Lmeaj2Exmeg7fenjhRUgz1lPSezy1CuhPYbgQtbQj4jZfEAEMlaL+vupsvhjqCyjzob0yxsmQ==}
     engines: {node: '>=10.19.0'}
 
-  ics@3.7.2:
-    resolution: {integrity: sha512-UC5bBJYKyzkYZv4/AoIV9dsZw+rwFkUOtHHhnxmb0HTUEpfDmfl5sB9DlePKrTxx6SGMXiIQbiElf66viSTB0A==}
+  ics@3.13.2:
+    resolution: {integrity: sha512-ueOfJHISZhpX4hs00h2NqDyI80mTYLoCMvjAAbH/nF12oR4iefCHcxRkqY7UuR5XVEmeNK51OZB+uvdPhnzRpA==}
 
   json-buffer@3.0.1:
     resolution: {integrity: sha512-4bV5BfR2mqfQTJm+V5tPPdf+ZpuhiIvTuAB5g8kcrXOZpTT/QwwVRWBywX1ozr6lEuPdbHxwaJlm9G6mI2sfSQ==}
@@ -664,7 +664,7 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  ics@3.7.2:
+  ics@3.13.2:
     dependencies:
       nanoid: 3.3.7
       runes2: 1.1.4
