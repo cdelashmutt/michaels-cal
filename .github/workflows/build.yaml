@@ -3,7 +3,14 @@ name: build-image
 on:
   push:
     branches: [main]
-    paths: [Containerfile, .github/workflows/build.yaml, src/**, package.json, pnpm-lock.yaml]
+    paths:
+      [
+        Containerfile,
+        .github/workflows/build.yaml,
+        src/**,
+        package.json,
+        pnpm-lock.yaml,
+      ]
   workflow_dispatch:
 
 permissions:
