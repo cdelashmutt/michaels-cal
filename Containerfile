@@ -1,4 +1,4 @@
-FROM docker.io/library/node:22.22.3-alpine
+FROM docker.io/library/node:22.24.0-alpine
 
 ENV NODE_ENV=production \
     REFRESH_INTERVAL=21600 \
