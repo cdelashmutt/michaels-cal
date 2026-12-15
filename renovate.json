@@ -3,5 +3,12 @@
   "extends": ["config:recommended"],
   "dockerfile": {
     "fileMatch": ["^Containerfile$"]
-  }
+  },
+  "packageRules": [
+    {
+      "groupName": "all non-major dependencies",
+      "matchUpdateTypes": ["patch", "minor"],
+      "matchPackageNames": ["*"]
+    }
+  ]
 }
