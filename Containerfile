@@ -4,7 +4,7 @@ ENV NODE_ENV=production \
     REFRESH_INTERVAL=21600 \
     PORT=8080
 
-RUN corepack enable
+RUN npm install -g pnpm
 
 WORKDIR /app
 
