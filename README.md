@@ -67,3 +67,24 @@ you can have this run on a regular schedule, like every day at 8pm with a cron j
 ([crontab.guru](https://crontab.guru) is useful for figuring out the sequence you want)
 
 now as long as you have a webserver running on your VPS hosting the directory that the script writes to, you can subscribe to the calendar file in your calendar app of choice via `http://<your-vps-ip>/michaels-cal.ics`
+
+## running as a container
+
+the `Containerfile` builds an image that regenerates the calendar on a timer
+(`REFRESH_INTERVAL` seconds, default 6h) and serves only `/michaels-cal.ics`
+on port `8080`. the script's other output (`login.html`, `schedule.html`,
+the month JSON dumps) contains personal data and is never served.
+
+```bash
+docker build -f Containerfile -t michaels-cal .
+docker run -p 8080:8080 \
+  -e MICHAELS_USER=... -e MICHAELS_PASS=... \
+  michaels-cal
+```
+
+the `build-image` GitHub Action builds and pushes this image to
+`ghcr.io/<owner>/michaels-cal` on pushes to `main` and weekly, to pick up
+base image security patches.
+
+the calendar exposes your shift schedule and has no authentication. put it
+behind auth or an unguessable path if it's reachable from the internet.
