@@ -94,6 +94,7 @@ async function fetchSchedule(opts: {
   const [month, year] =
     html
       .querySelector("#htmlHeaderTable td")
+      // biome-ignore lint/performance/useDomNodeTextContent: textContent decodes &nbsp; to a space, breaking the split below
       ?.innerText.trim()
       ?.split("&nbsp;") ?? fail("missing current month");
 
@@ -110,6 +111,7 @@ async function fetchSchedule(opts: {
     schedule: dayEls.map((it, i) => ({
       isVacation: !!it.querySelector(".calendarCellVacation"),
       shiftName:
+        // biome-ignore lint/performance/useDomNodeTextContent: kept consistent with the innerText usage above, which is load-bearing
         it.querySelector(".calendarTextShiftName")?.innerText.trim() ?? "",
       date: new Date(`${month} ${i + 1} ${year}`),
     })),
