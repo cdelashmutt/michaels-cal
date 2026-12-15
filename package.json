@@ -18,7 +18,7 @@
     "tough-cookie": "^6.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^1.8.3",
+    "@biomejs/biome": "^2.0.0",
     "@types/node": "^26.0.0",
     "@types/tough-cookie": "^4.0.5",
     "tsx": "^4.10.2"
