@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       got:
-        specifier: ^14.6.6
+        specifier: ^14.2.1
         version: 14.6.6
       ics:
         specifier: ^3.7.2
