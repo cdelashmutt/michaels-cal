@@ -4,6 +4,10 @@
   "dockerfile": {
     "fileMatch": ["^Containerfile$"]
   },
+  "minimumReleaseAge": "4 days",
+  "vulnerabilityAlerts": {
+    "minimumReleaseAge": "0 days"
+  },
   "lockFileMaintenance": {
     "enabled": true
   },
