@@ -13,7 +13,7 @@ importers:
         version: 16.3.2
       ics:
         specifier: ^3.7.2
-        version: 3.13.2
+        version: 3.13.3
       node-html-parser:
         specifier: ^9.0.0
         version: 9.0.22
@@ -353,8 +353,8 @@ packages:
   http-cache-semantics@4.3.0:
     resolution: {integrity: sha512-M5t5LlJpS1UHMjvwRQVdFHvPISGeLAxNcrWuJkeGh0KxsqCHZ1O3NXZU/8x7cD0BDcGW8kapxMKTvwlqrNkHkA==}
 
-  ics@3.13.2:
-    resolution: {integrity: sha512-ueOfJHISZhpX4hs00h2NqDyI80mTYLoCMvjAAbH/nF12oR4iefCHcxRkqY7UuR5XVEmeNK51OZB+uvdPhnzRpA==}
+  ics@3.13.3:
+    resolution: {integrity: sha512-zfHnWsZFNfjMPLIKkUw1ASkSlHoAsvmIU2Sqc2jR1+1aZo4rQDaft7/5ZjJnckEDUaSeUXh1N6drX+UAW0A3qw==}
 
   is-stream@4.0.1:
     resolution: {integrity: sha512-Dnz92NInDqYckGEUJv689RbRiTSEHCQ7wOVeALbkOz999YpqT46yMRIGtSNl2iCL1waAZSx40+h59NV/EwzV/A==}
@@ -686,7 +686,7 @@ snapshots:
 
   http-cache-semantics@4.3.0: {}
 
-  ics@3.13.2:
+  ics@3.13.3:
     dependencies:
       nanoid: 3.3.7
       runes2: 1.1.4
