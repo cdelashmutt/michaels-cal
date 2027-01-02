@@ -4,7 +4,7 @@ ENV NODE_ENV=production \
     REFRESH_INTERVAL=21600 \
     PORT=8080
 
-RUN npm install -g pnpm@12.30.1
+RUN npm install -g pnpm@12.31.0
 
 WORKDIR /app
 
